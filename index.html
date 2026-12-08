@@ -111,8 +111,8 @@ main#content {
 
 <ul class="topnav">
     
-<li><a href="index.html">Home</a></li></li>
-<li><a href="#" onclick="loadContent('VisualArt'); return false;">Term 1</a></li> 
+<li><a href="index.html">Home</a></li>
+<li><a href="#" onclick="loadcontent('VisualArt'); return false;">Term 1</a></li> 
 
 <li class="dropdown">
 <a href="javascript:void(0)" class="dropbtn">Term 2</a>
@@ -135,7 +135,7 @@ main#content {
 </div>
 </li>
 
-<li><a href="#" onclick="loadContent('ComingSoon'); return false;">Term 3</a></li>
+<li><a href="#" onclick="loadcontent('ComingSoon'); return false;">Term 3</a></li>
 <li><a href="https://www.facebook.com/share/19zzHz3LcJ/?mibextid=wwXIfr">About</a></li>
 </ul>
 
@@ -169,7 +169,7 @@ main#content {
 function loadcontent(section) {
 const content = document.getElementById('content');
 
-if (page === 'mission') {
+if (section === 'mission') {
 content.innerHTML =
 `<h2> Mission </h2>
 <p> To protect and promote the
@@ -195,7 +195,7 @@ and share responsibility for
 developing lifelong learners.</p>`;
 }
 
-else if (page === 'vision') {
+else if (section === 'vision') {
 content.innerHTML =
 `<h2> Vision</h2>
 <p>We dream of Filipinos
