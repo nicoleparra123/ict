@@ -109,8 +109,9 @@ main#content {
 <p>Brgy. Santo Domingo Integrated High School</p>
 </header>
 
-<ul>
-<li><a href="index.html">Home</a></li>
+<ul class="topnav">
+    
+<li><a href="index.html">Home</a></li></li>
 <li><a href="#" onclick="loadContent('VisualArt'); return false;">Term 1</a></li> 
 
 <li class="dropdown">
@@ -168,7 +169,7 @@ main#content {
 function loadcontent(section) {
 const content = document.getElementById('content');
 
-if (section === 'mission') {
+if (page === 'mission') {
 content.innerHTML =
 `<h2> Mission </h2>
 <p> To protect and promote the
@@ -194,7 +195,7 @@ and share responsibility for
 developing lifelong learners.</p>`;
 }
 
-else if (section === 'vision') {
+else if (page === 'vision') {
 content.innerHTML =
 `<h2> Vision</h2>
 <p>We dream of Filipinos
