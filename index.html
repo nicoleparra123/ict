@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -38,6 +39,7 @@ nav.sidebar li {
 }
 
 nav.sidebar a {
+    display: block;
     text-decoration: none;
     color: #FFF0F5;
     font-weight: bold;
@@ -110,9 +112,10 @@ main#content {
 </header>
 
 <ul class="topnav">
-    
-<li><a href="index.html">Home</a></li>
-<li><a href="#" onclick="loadContent('VisualArt'); return false;">Term 1</a></li> 
+
+<li><a href="#" onclick="loadContent('home'); return false;">Home</a></li>
+
+<li><a href="#" onclick="loadContent('VisualArt'); return false;">Term 1</a></li>
 
 <li class="dropdown">
 <a href="javascript:void(0)" class="dropbtn">Term 2</a>
@@ -136,25 +139,33 @@ main#content {
 </li>
 
 <li><a href="#" onclick="loadContent('ComingSoon'); return false;">Term 3</a></li>
+
 <li><a href="https://www.facebook.com/share/19zzHz3LcJ/?mibextid=wwXIfr">About</a></li>
+
 </ul>
 
 <div class="container">
 
 <nav class="sidebar">
 <ul>
-<li><a onclick="loadContent('mission')">Mission</a></li>
-<li><a onclick="loadContent('vision')">Vision</a></li>
-<li><a onclick="loadContent('core')">Core Values</a></li>
-<li><a onclick="loadContent('philo')">Philosophy</a></li>
+
+<li><a href="#" onclick="loadContent('mission'); return false;">Mission</a></li>
+
+<li><a href="#" onclick="loadContent('vision'); return false;">Vision</a></li>
+
+<li><a href="#" onclick="loadContent('core'); return false;">Core Values</a></li>
+
+<li><a href="#" onclick="loadContent('philo'); return false;">Philosophy</a></li>
+
 </ul>
 </nav>
 
 <main id="content">
 
-<h2>Term 1!</h2>
-<p>Visual Arts</p>
-<p>Halcon - 10</p>
+<h2>Welcome to SDIHS!</h2>
+<p>Batang Santo Likas na mabait, matalino, at aktibo!</p>
+<p>School for talented students.</p>
+<p>10-Halcon</p>
 
 </main>
 
@@ -167,9 +178,21 @@ main#content {
 <script>
 
 function loadContent(section) {
+
 const content = document.getElementById('content');
 
-if (section === 'mission') {
+if (section === 'home') {
+
+content.innerHTML =
+`<h2>Welcome to SDIHS!</h2>
+<p>Batang Santo Likas na mabait, matalino, at aktibo!</p>
+<p>School for talented students.</p>
+<p>10-Halcon</p>`;
+
+}
+
+else if (section === 'mission') {
+
 content.innerHTML =
 `<h2> Mission </h2>
 <p> To protect and promote the
@@ -193,9 +216,11 @@ Family, community and other
 stake holders are actively engaged
 and share responsibility for
 developing lifelong learners.</p>`;
+
 }
 
 else if (section === 'vision') {
+
 content.innerHTML =
 `<h2> Vision</h2>
 <p>We dream of Filipinos
@@ -213,29 +238,39 @@ institution,
 the Department of Education
 continuously improves itself
 to better serve its stakeholders.</p>`;
+
 }
 
 else if (section === 'core') {
+
 content.innerHTML =
 `<h2> Core Values </h2>
 <p>Maka-Diyos<br>Makatao<br>Makakalikasan<br>Makabansa</p>`;
+
 }
 
 else if (section === 'philo') {
+
 content.innerHTML =
 `<h2> Philosophy </h2>
 <p> The philosophies shape the principles that guide teaching and learning in the Philippines' education system. Perennialism Progressivism Reconstructionism Existentialism Pragmatism Rationalism Utilitarianism Empiricism</p>`;
+
 }
-else if (section === 'VisualArts') {
+
+else if (section === 'VisualArt') {
+
 content.innerHTML =
-`<h2> VisualArts </h2>
-`;
+`<h2>VISUAL ARTS</h2>`;
+
 }
+
 else if (section === 'ComingSoon') {
+
 content.innerHTML =
-`<h2> ComingSoon </h2>
-`;
+`<h2>COMING SOON</h2>`;
+
 }
+
 }
 
 </script>
